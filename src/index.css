@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --paper-bg: #FAF7F2;
+  --paper-card: #FFFDF9;
+  --paper-muted: #F3EDE3;
+  --paper-border: #E6DDD0;
+  --ink-primary: #231F20;
+  --ink-secondary: #685F57;
+
+  /* Pastel accents */
+  --pastel-sage-bg: #DCE9DF;
+  --pastel-sage-text: #2F523B;
+  --pastel-sage-accent: #6E9B7D;
+
+  --pastel-rose-bg: #F6E2E0;
+  --pastel-rose-text: #7A3B37;
+  --pastel-rose-accent: #D68A83;
+
+  --pastel-lavender-bg: #E6E2F6;
+  --pastel-lavender-text: #453C74;
+  --pastel-lavender-accent: #8F84CC;
+
+  --pastel-butter-bg: #F9ECD5;
+  --pastel-butter-text: #734F1C;
+  --pastel-butter-accent: #D9A14A;
+
+  --pastel-sky-bg: #DFECF4;
+  --pastel-sky-text: #2C5168;
+  --pastel-sky-accent: #74A4C0;
+}
+
+.dark {
+  --paper-bg: #161412;
+  --paper-card: #1F1C19;
+  --paper-muted: #292521;
+  --paper-border: #36302A;
+  --ink-primary: #F3EDE3;
+  --ink-secondary: #A99F95;
+
+  --pastel-sage-bg: rgba(127, 168, 141, 0.16);
+  --pastel-sage-text: #B4D7BF;
+  --pastel-sage-accent: #8AB899;
+
+  --pastel-rose-bg: rgba(217, 140, 134, 0.16);
+  --pastel-rose-text: #F2BDB8;
+  --pastel-rose-accent: #E09A94;
+
+  --pastel-lavender-bg: rgba(149, 139, 209, 0.17);
+  --pastel-lavender-text: #C8C1EE;
+  --pastel-lavender-accent: #A59CE0;
+
+  --pastel-butter-bg: rgba(221, 168, 83, 0.16);
+  --pastel-butter-text: #F3D196;
+  --pastel-butter-accent: #E2B364;
+
+  --pastel-sky-bg: rgba(116, 164, 192, 0.16);
+  --pastel-sky-text: #B4D7EC;
+  --pastel-sky-accent: #85B5D1;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--paper-bg);
+  color: var(--ink-primary);
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+/* Subtle paper grain texture overlay */
+.paper-surface {
+  background-color: var(--paper-card);
+  border-color: var(--paper-border);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--paper-border);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-secondary);
+}
